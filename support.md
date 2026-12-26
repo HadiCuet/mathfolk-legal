@@ -5,13 +5,20 @@ Mathfolk is math practice for grades 2 to 5 that works problems the way your chi
 ## Common questions
 
 ### What is free?
-**Today's page, every day**, with every school method and every grade. Also free: practice tests a grown-up has already given, Try these again, the quick check, Schoolwork activities a teacher hands out, and worksheets opened from a printed sheet's QR code.
+**Today's page, 5 problems every day**, with every school method and every grade. Mathfolk picks them from your child's grade and progress. Also free: 3 problems to try in the homework helper, this week's progress, which problems were right on the latest page, practice tests a grown-up has already given, Try these again, the quick check, How school teaches it, Schoolwork activities a teacher hands out, and worksheets opened from a printed sheet's QR code.
 
 ### What does Mathfolk Pro add?
-As many pages as your child likes on any day; pages you make yourself (any grade skill, word problems, missing numbers or the exact problems from homework); practice tests with no hints; the homework helper; the full progress view (how every skill stands, the times-table map, what Mathfolk noticed, and a PDF report); and printables with answer keys in versions A to D, fact-fluency checks and a results spreadsheet.
+- **Longer daily pages:** up to 30 problems, on the skill the class is doing, with word problems, fact warm-ups and review.
+- **More pages:** as many as your child likes on any day.
+- **What went wrong:** what your child wrote on every page, the mistake behind it, and the work step by step.
+- **Pages you make yourself:** any grade skill, word problems, missing numbers or the exact problems from homework.
+- **Practice tests** with no hints.
+- **The whole homework helper:** every problem, not only the first 3.
+- **Full progress:** how every skill stands, the times-table map, what Mathfolk noticed, and a PDF report.
+- **Printables:** worksheets in versions A to D with answer keys, fact-fluency checks and a results spreadsheet.
 
 ### What does Pro cost?
-$29.99 a year, $4.99 a month, or $59.99 once, in the US. There is no free trial. Every plan is shared with your family through Family Sharing.
+$39.99 a year, $7.99 a month, or $79.99 once, in the US. There is no free trial. Every plan is shared with your family through Family Sharing.
 
 ### How do I cancel?
 Open the Settings app, tap your name, then **Subscriptions**, and choose Mathfolk. Cancel at least 24 hours before the period ends and you are not charged again. The one-time purchase never renews, so there is nothing to cancel. In Mathfolk, **Grown-ups → Your plan → Manage or cancel** opens the same screen.
