@@ -5,7 +5,7 @@ Mathfolk is math practice for grades 2 to 5 that works problems the way your chi
 ## Common questions
 
 ### What is free?
-**Today's page, 5 problems every day**, with every school method and every grade. Mathfolk picks them from your child's grade and progress. Also free: 3 problems to try in the homework helper, this week's progress, which problems were right on the latest page, practice tests a grown-up has already given, Try these again, the quick check, How school teaches it, Schoolwork activities a teacher hands out, and worksheets opened from a printed sheet's QR code.
+**Today's page, 5 problems every day**, with every school method and every grade. Mathfolk picks them from your child's grade and progress. Also free: 3 problems to try in the homework helper, this week's progress, which problems were right on the latest page, what went wrong and why on the first page with a mistake Mathfolk can explain, practice tests a grown-up has already given, Try these again, the quick check, How school teaches it, Schoolwork activities a teacher hands out, and worksheets opened from a printed sheet's QR code.
 
 ### What does Mathfolk Pro add?
 - **Longer daily pages:** up to 30 problems, on the skill the class is doing, with word problems, fact warm-ups and review.
