@@ -1,6 +1,6 @@
 # Mathfolk — Privacy Policy
 
-**Effective date:** December 25, 2026
+**Effective date:** January 2, 2027
 
 Mathfolk is a math practice app for children in grades 2 to 5, set up and looked after by a parent or a teacher. It is built to be private: there is no account, no advertising, no analytics and no tracking, and nothing your child does in Mathfolk is sent to us. This policy explains the little data the app handles, why, and the choices you have.
 
@@ -30,7 +30,7 @@ Everything below is kept by Mathfolk on the iPhone or iPad it runs on. If you us
 - **QR codes on printed sheets.** A worksheet's code holds the sheet's title, its version letter and its problems, never anything about your child. Scanning one with the Camera opens the same sheet in Mathfolk.
 - **Apple Schoolwork, at school only.** Teachers can hand out Mathfolk activities with Apple's Schoolwork app. When a student opens one on an iPad signed in with a school's Managed Apple Account, Mathfolk reports to Apple's ClassKit framework the time spent, the number of problems right the first time and how far the student got. Apple passes that to the student's teacher in Schoolwork. Mathfolk itself receives none of it. This works only under the school's account and Apple's agreement with the school; at home, with a personal Apple Account, nothing is reported.
 - **Purchases.** If you buy Mathfolk Pro, as a subscription or as a one-time purchase, **Apple** handles the payment and tells the app only whether Pro is on. Family Sharing and Ask to Buy are Apple features too. We never see your name, your card or your Apple Account.
-- **Email you send us.** If you write to us, we receive your email address, what you write and anything you attach. **Contact support** in the app adds the app's version, your device type and your iOS version to the email; you can see and change them before you send it.
+- **Email you send us.** If you write to us, we receive your email address, what you write and anything you attach. **Contact support** in the app adds the app's version, your device type and your iOS version to the email. If Mathfolk can't open your child's saved work, **Write to us** on that screen adds the error message, too. You can see and change all of it before you send it.
 - **Crash reports from Apple.** If you have chosen in iOS Settings to share analytics with app developers, Apple may send us crash reports that don't identify you. Apple's privacy policy applies.
 
 ### Not collected
